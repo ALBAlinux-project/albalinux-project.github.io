@@ -218,6 +218,14 @@
     }
   ];
 
+  var PROFILE = {
+    name: "nagano un-co社長（自称）",
+    company: "株式会社nagano un-co代表取締役。社員は本人のみ。",
+    career: "経歴: 小学生の頃に社長になり、現在も辞める予定はない。",
+    hobby: "趣味: 一日一回の見直し。座右の銘は「まず一回流す」。",
+    note: "※ このプロフィールは冗談です。実在の会社や人物とは関係ありません。"
+  };
+
   var app = document.getElementById("app");
 
   function escapeHtml(s) {
@@ -238,13 +246,13 @@
     return '<section class="profile">' +
       '<div class="avatar">社</div>' +
       '<div>' +
-        '<h2>猫田潤</h2>' +
-        '<p>株式会社nagano's un-co代表取締役。社員は本人のみ。</p>' +
-        '<p>経歴: 小学生の頃に社長になり、現在も辞める予定はない。</p>' +
-        '<p>趣味: 一日一回の見直し。座右の銘は「まず一回流す。そして土星にする」。</p>' +
-        '<p class="note">※ このプロフィールは冗談です。実在の会社や人物とは関係ありません。</p>' +
-      '</div>' +
-    '</section>';
+        "<h2>" + escapeHtml(PROFILE.name) + "</h2>" +
+        "<p>" + escapeHtml(PROFILE.company) + "</p>" +
+        "<p>" + escapeHtml(PROFILE.career) + "</p>" +
+        "<p>" + escapeHtml(PROFILE.hobby) + "</p>" +
+        '<p class="note">' + escapeHtml(PROFILE.note) + "</p>" +
+      "</div>" +
+    "</section>";
   }
 
   function renderList() {
