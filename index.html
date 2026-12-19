@@ -97,10 +97,12 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
   }
   .brand { font-size: 18px; font-weight: 600; letter-spacing: 0.02em; }
   .brand span { color: var(--accent); }
-  nav { display: flex; gap: 8px; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; }
   nav a {
     color: var(--accent-text);
     background: var(--accent-bg);
@@ -255,7 +257,7 @@
   footer a:hover { text-decoration: underline; }
 
   @media (max-width: 520px) {
-    header { padding: 14px 20px; flex-wrap: wrap; gap: 10px; }
+    header { padding: 14px 20px; }
     nav a { padding: 8px 14px; }
     .grid { grid-template-columns: 1fr; }
     .card { padding: 24px; }
@@ -268,8 +270,8 @@
   <div class="brand">Aurore <span>・ Norrsken Linux</span></div>
   <nav>
     <a href="#projects">プロジェクト</a>
+    <a href="blog.html">ブログ</a>
     <a href="terms.html">利用規約</a>
-    <a href="privacy.html">プライバシーポリシー</a>
   </nav>
 </header>
 
@@ -323,7 +325,9 @@ cargo build --release --locked
 <footer>
   <div>Norrsken Linux ・ GPL-3.0-or-later ・ Designed in Myou+2</div>
   <div class="credit">Made by 猫田（ALBALinuxの中の人だよ）</div>
-  <div class="links"><a href="terms.html">利用規約</a></div>
+  <div class="links">
+    <a href="blog.html">ブログ</a> ・ <a href="terms.html">利用規約</a> ・ <a href="privacy.html">プライバシーポリシー</a>
+  </div>
 </footer>
 
 </body>
